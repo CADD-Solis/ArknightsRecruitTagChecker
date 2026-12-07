@@ -23,7 +23,7 @@
 
 ## ダウンロードと起動
 
-1. [最新リリース](https://github.com/CADD-Solis/ArknightsRecruitTagChecker/releases/latest)から、通常は軽量版のZIP（約32MB）をダウンロードします。
+1. [最新リリース](https://github.com/CADD-Solis/ArknightsRecruitTagChecker/releases/latest)から、通常は軽量版のZIP（約30.9MB）をダウンロードします。
 2. 書き込み可能なフォルダにZIPを展開します。
 3. 展開したフォルダ内の `ArknightsRecruit.exe` を起動します。
 
